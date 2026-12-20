@@ -1,0 +1,32 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="TeknikServisWeb.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="tr">
+<head runat="server" id="Head1">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teknik Servis</title>
+    <link href="Content/site.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="ust">
+            <div class="kap">
+                <a class="logo" href="Default.aspx"><span>&#128295;</span> Teknik Servis</a>
+                <nav class="menu">
+                    <a href="Default.aspx" class="<%= Aktif("default") %>">Ana Sayfa</a>
+                    <a href="Sorgula.aspx" class="<%= Aktif("sorgula") %>">Cihaz Sorgula</a>
+                    <a href="Iletisim.aspx" class="<%= Aktif("iletisim") %>">İletişim</a>
+                </nav>
+            </div>
+        </header>
+        <main>
+            <asp:ContentPlaceHolder ID="Icerik" runat="server" />
+        </main>
+        <footer class="alt-bilgi">
+            <div class="kap">
+                &copy; <%= DateTime.Now.Year %> Teknik Servis ve Ürün Takip Sistemi &nbsp;•&nbsp; Cihazınızın durumunu seri numarası ile 7/24 sorgulayabilirsiniz.
+            </div>
+        </footer>
+    </form>
+</body>
+</html>
