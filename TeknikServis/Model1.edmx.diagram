@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1cdcbdb621c54de793607253568b9cfa" Name="Diagram1" ZoomLevel="70">
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLADMIN" Width="1.75" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLAIANALIZ" Width="1.75" PointX="3.5" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLARIZADETAY" Width="1.75" PointX="6.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLBILDIRIM" Width="1.75" PointX="9.0" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLCARI" Width="1.75" PointX="11.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLDEPARTMAN" Width="1.75" PointX="14.5" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLFATURABILGI" Width="1.75" PointX="0.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLFATURADETAY" Width="1.75" PointX="3.5" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLGIDER" Width="1.75" PointX="6.25" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLILLER" Width="1.75" PointX="9.0" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLKATEGORI" Width="1.75" PointX="11.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLMESAJ" Width="1.75" PointX="14.5" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLNOTLARIM" Width="1.75" PointX="0.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLPERSONEL" Width="1.75" PointX="3.5" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLURUN" Width="1.75" PointX="6.25" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLURUNHAREKET" Width="1.75" PointX="9.0" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLURUNKABUL" Width="1.75" PointX="11.75" PointY="9.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DbTeknikServisModel.TBLURUNTAKIP" Width="1.75" PointX="14.5" PointY="9.75" IsExpanded="true" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLAIANALIZ_TBLURUNKABUL" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLARIZADETAY_TBLURUNKABUL" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLFATURABILGI_TBLCARI" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLFATURABILGI_TBLPERSONEL" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLFATURADETAY_TBLFATURABILGI" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLPERSONEL_TBLDEPARTMAN" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUN_TBLKATEGORI" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNHAREKET_TBLCARI" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNHAREKET_TBLPERSONEL" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNHAREKET_TBLURUN" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNKABUL_TBLCARI" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNKABUL_TBLPERSONEL" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNKABUL_TBLURUN" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNTAKIP_TBLURUN" ManuallyRouted="false" />
+        <AssociationConnector Association="DbTeknikServisModel.FK_TBLURUNTAKIP_TBLURUNKABUL" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
